@@ -1,0 +1,19 @@
+{
+"name": "hook-generator-backend",
+"private": true,
+"version": "0.1.0",
+"type": "commonjs",
+"main": "server.cjs",
+"scripts": {
+"start": "node server.cjs",
+"dev": "nodemon server.cjs"
+},
+"dependencies": {
+"express": "^4.21.2",
+"dotenv": "^16.6.0",
+"node-fetch": "^3.3.2"
+},
+"devDependencies": {
+"nodemon": "^3.0.1"
+}
+}
